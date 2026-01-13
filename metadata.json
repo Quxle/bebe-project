@@ -1,0 +1,7 @@
+{
+  "name": "Search2Service",
+  "description": "A comprehensive service finder and job portal connecting local service providers like doctors, plumbers, and beauty parlours with customers and job seekers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
